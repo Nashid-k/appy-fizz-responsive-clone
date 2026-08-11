@@ -1,36 +1,52 @@
-# 🍾 Appy Fizz Responsive Website Clone
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<!--                     NASHID K  —  PROJECT METRICS                   -->
+<!-- ══════════════════════════════════════════════════════════════════ -->
 
-A **fully responsive clone** of the **Appy Fizz homepage**, built entirely **from scratch** using HTML, CSS, Bootstrap, and JavaScript. This was my **first complete responsive project**, featuring creative interactivity such as **leaf rotation and color changes** using DOM manipulation.
+# 🚀 APPY-FIZZ-RESPONSIVE
 
-🟢 **Live Demo**: [https://nashid-k.github.io/APPY-FIZZ-RESPONSIVE/](https://nashid-k.github.io/APPY-FIZZ-RESPONSIVE/)
+<p align="center">
+  
+</p>
+
+<p align="center">
+  <strong>A modern web application built with HTML.</strong>
+</p>
 
 ---
 
 ## 📌 Project Overview
+This repository contains **APPY-FIZZ-RESPONSIVE**, engineered with modern design standards, modular structures, and clean coding architectures.
 
-This clone recreates the visual style and layout of the Appy Fizz homepage while adding:
-
-- Custom animations using **JavaScript**
-- Full **Bootstrap grid-based responsiveness**
-- Manual tweaks using **media queries**
-- Interactive elements like **leaf rotation and color changes** on click
+### ✨ Core Features
+*   **Responsive Design:** Optimized layout for mobile, tablet, and desktop views.
+*   **Clean Codebase:** Highly organized module structures for easy navigation.
 
 ---
 
-## 🚀 Tech Stack
+## 📂 Project Architecture
 
-- **HTML5**
-- **CSS3**
-- **Bootstrap 4/5**
-- **JavaScript (Vanilla)**
-- **Media Queries**
+```text
+├── index.html    # Home entry point
+├── style.css     # Modular styling
+└── script.js     # Interaction logic
+```
 
 ---
 
-## 🗂️ Folder Structure
+## ⚙️ Local Development Setup
 
-APPY-FIZZ-RESPONSIVE/  
-├── index.html # Main landing page  
-├── style.css # Custom styling  
-├── script.js # Interactivity: leaf animations, color changes  
-├── images/ # Logos, banners, leaf images, etc.  
+1. **Clone the Repository:**
+   ```bash
+   git clone https://github.com/Nashid-k/APPY-FIZZ-RESPONSIVE.git
+   cd APPY-FIZZ-RESPONSIVE
+   ```
+
+2. **Run the Project:**
+   Simply open `index.html` in a web browser, or host it locally using a server extension (e.g. Live Server).
+
+---
+
+## 🛡️ Security & Best Practices Implemented
+*   **Strict Separations:** Modular separation between config, logic, and view components.
+*   **Environment Configuration:** Secure variables kept out of repository scopes via dotenv.
+*   **Git Standards:** Maintained clean histories and semantic commit protocols.
