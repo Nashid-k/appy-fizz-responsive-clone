@@ -10,6 +10,8 @@
 
 <p align="center">
   <strong>A modern web application built with HTML.</strong>
+
+🟢 **Live Demo**: [https://Nashid-k.github.io/appy-fizz-responsive-clone/](https://Nashid-k.github.io/appy-fizz-responsive-clone/)
 </p>
 
 ---
